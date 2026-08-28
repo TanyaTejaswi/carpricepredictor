@@ -3,9 +3,12 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
+import os
 
 # Step 2: Load dataset
-df = pd.read_csv(r"C:\tanya_vscode\carpricepredictor\Cleaned_Car_data.csv")
+base_dir = os.path.dirname(__file__)
+
+df = pd.read_csv(os.path.join(base_dir, "Cleaned_Car_data.csv"))
 
 # Step 3: Prepare data
 # (Drop non-useful column like name if present)

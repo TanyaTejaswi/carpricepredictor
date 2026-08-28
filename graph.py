@@ -1,9 +1,11 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
+import os
 
 # Load dataset
-df = pd.read_csv(r"C:\tanya_vscode\carpricepredictor\Cleaned_Car_data.csv")
+base_dir = os.path.dirname(__file__)
+df = pd.read_csv(os.path.join(base_dir, "Cleaned_Car_data.csv"))
 
 # ✅ Remove outliers (important for clean graph)
 df = df[df["kms_driven"] < 150000]

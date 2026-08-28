@@ -10,7 +10,7 @@ CORS(app)
 
 base_dir = os.path.dirname(__file__)
 
-model_path = r'C:\tanya_vscode\LinearRegressionModel.pkl'
+model_path = os.path.join(base_dir, 'LinearRegressionModel.pkl')
 csv_path = os.path.join(base_dir, 'Cleaned_Car_data.csv')
 
 model = pickle.load(open(model_path, 'rb'))
